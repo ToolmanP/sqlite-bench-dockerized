@@ -8,7 +8,7 @@ UNAME_S := $(shell uname -s)
 ifeq ($(UNAME_S),Darwin)
 	LDFLAGS=-lpthread -ldl -lm
 else
-	LDFLAGS=-lpthread -ldl -lm -static
+	LDFLAGS=-lpthread -ldl -lm
 endif
 
 
